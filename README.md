@@ -1,14 +1,19 @@
-# PASHA Tech Guide
+# PASHA TV — multilingual setup guide
 
-A static, multilingual technical guide for Google TV and Android TV setup.
+Public GitHub Pages site for independent technical setup guides in German, Russian and English.
+
+## Live website
+https://smart222tech.github.io/PASHATVsite/
 
 ## Pages
-- `index.html` — English landing page
-- `de/index.html` — German guide
-- `ru/index.html` — Russian guide
+- `/` — language selector
+- `/de/` — German setup guide
+- `/ru/` — Russian setup guide
+- `/guides/google-tv-setup.html` — English Google TV setup checklist
 - `sitemap.xml` and `robots.txt` — crawler discovery files
 
-## Publishing
-This repository is currently private. GitHub Pages on GitHub Free requires a public repository. Before publishing, review all content and confirm that any external services or playlists promoted are lawful and authorized. GitHub Pages instructions: https://docs.github.com/en/pages/quickstart
+## Search indexing
+Canonical URLs, hreflang alternates, sitemap and robots.txt use the actual published project URL: `https://smart222tech.github.io/PASHATVsite/`.
 
-The canonical URLs currently assume a project site at https://smart222tech.github.io/PASHATV/. If the repository or Pages URL changes, update canonical links, hreflang links, and sitemap.xml.
+## Responsible use
+The guides cover device setup and player configuration. Users must use only services and playlists they are authorized to access. The project does not provide or endorse unauthorized streams.
